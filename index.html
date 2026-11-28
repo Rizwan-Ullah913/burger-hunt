@@ -1,0 +1,626 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Burger Hunt | Flame-Grilled Smash Burgers, Online Ordering & Table Booking</title>
+  <meta name="description" content="Order handcrafted Wagyu smash burgers, crispy Nashville chicken, loaded truffle fries, and book your table online at Burger Hunt." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Syne:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Promo Banner -->
+  <div class="promo-bar">
+    <div class="container promo-inner">
+      <p>🔥 Free delivery on orders above <strong>Rs. 2,500</strong> &bull; Apply code <button type="button" class="promo-chip" data-promo="HUNT15" title="Click to copy promo code">HUNT15</button> for 15% OFF</p>
+      <span class="promo-hours">Open Daily: 12:00 PM – 2:00 AM</span>
+    </div>
+  </div>
+
+  <!-- Sticky Navigation Header -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="#home" class="brand" aria-label="Burger Hunt Home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect width="36" height="36" rx="10" fill="url(#bhGrad)" />
+            <path d="M9 15.5C9 11.9 13 9.5 18 9.5C23 9.5 27 11.9 27 15.5H9Z" fill="#16110C" />
+            <rect x="8" y="17" width="20" height="3.2" rx="1.6" fill="#16110C" />
+            <path d="M9.5 21.8H26.5C26.5 24.4 24.4 26 21.5 26H14.5C11.6 26 9.5 24.4 9.5 21.8Z" fill="#16110C" />
+            <defs>
+              <linearGradient id="bhGrad" x1="0" y1="0" x2="36" y2="36" gradientUnits="userSpaceOnUse">
+                <stop stop-color="#F59E0B" />
+                <stop offset="1" stop-color="#EA580C" />
+              </linearGradient>
+            </defs>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <strong>BURGER HUNT</strong>
+          <small>SMOKEHOUSE &amp; GRILL</small>
+        </span>
+      </a>
+
+      <nav class="navbar" id="navbar" aria-label="Primary Navigation">
+        <ul class="nav-links">
+          <li><a href="#home" class="nav-link active">Home</a></li>
+          <li><a href="#specials" class="nav-link">Combos</a></li>
+          <li><a href="#menu" class="nav-link">Order Menu</a></li>
+          <li><a href="#book-table" class="nav-link">Book Now</a></li>
+          <li><a href="#track-order" class="nav-link">Track Order</a></li>
+          <li><a href="#about" class="nav-link">Craft</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <a href="#book-table" class="btn btn-outline btn-sm hide-xs">Book a Table</a>
+        <button type="button" class="cart-trigger" id="open-cart-btn" aria-label="Open Order Cart">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="9" cy="21" r="1"></circle>
+            <circle cx="20" cy="21" r="1"></circle>
+            <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+          </svg>
+          <span class="cart-label">Order</span>
+          <span class="cart-badge" id="cart-badge">0</span>
+        </button>
+        <button type="button" class="mobile-menu-btn" id="mobile-menu-btn" aria-label="Toggle Menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Drawer Navigation -->
+  <div class="mobile-nav-drawer" id="mobile-nav-drawer" aria-hidden="true">
+    <div class="mobile-nav-content">
+      <a href="#home" class="mobile-nav-link">Home</a>
+      <a href="#specials" class="mobile-nav-link">Signature Combos</a>
+      <a href="#menu" class="mobile-nav-link">Full Menu &amp; Order</a>
+      <a href="#book-table" class="mobile-nav-link">Book a Table</a>
+      <a href="#track-order" class="mobile-nav-link">Live Order Tracker</a>
+      <a href="#about" class="mobile-nav-link">Our Craft</a>
+      <div class="mobile-nav-cta">
+        <a href="#menu" class="btn btn-primary btn-block mobile-nav-link">Order Online Now</a>
+        <a href="#book-table" class="btn btn-outline btn-block mobile-nav-link">Reserve a Table</a>
+      </div>
+    </div>
+  </div>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+      <div class="hero-bg-wrap" aria-hidden="true">
+        <img src="images/hero-burger.jpg" alt="" class="hero-bg-img" />
+        <div class="hero-overlay"></div>
+      </div>
+
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="eyebrow-pill">
+            <span class="pulse-dot"></span>
+            Live Kitchen Open &bull; Fresh Smash on Cast Iron
+          </div>
+          <h1>Hunt the Boldest <span class="text-gradient">Flame-Grilled</span> Burgers in Town</h1>
+          <p class="hero-subtitle">
+            Dry-aged prime beef smashed crisp on 500°F cast iron, layered with aged cheddar, house ember sauce, and warm buttered brioche. Order online in seconds or reserve your table for tonight.
+          </p>
+
+          <div class="hero-cta-group">
+            <a href="#menu" class="btn btn-primary btn-lg">
+              Order Online Now
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+            </a>
+            <a href="#book-table" class="btn btn-glass btn-lg">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+              Book a Table
+            </a>
+          </div>
+
+          <div class="hero-metrics">
+            <div class="metric-item">
+              <strong>4.9 ★</strong>
+              <span>1,840+ Reviews</span>
+            </div>
+            <div class="metric-divider"></div>
+            <div class="metric-item">
+              <strong>25 Min</strong>
+              <span>Hot Delivery</span>
+            </div>
+            <div class="metric-divider"></div>
+            <div class="metric-item">
+              <strong>100%</strong>
+              <span>Fresh Prime Cuts</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-showcase">
+          <div class="showcase-card">
+            <img src="download.jpeg" alt="Signature Hunter Wagyu Smash Burger" class="showcase-img" />
+            <div class="showcase-badge-top">Chef's #1 Pick</div>
+            <div class="showcase-footer">
+              <div>
+                <span class="showcase-tag">Signature Smash</span>
+                <h3>The Double Ember Wagyu</h3>
+                <p>Double patty, smoked cheddar, caramelized onions &amp; truffle aioli</p>
+              </div>
+              <div class="showcase-action">
+                <span class="showcase-price">Rs. 1,450</span>
+                <button type="button" class="btn btn-primary btn-sm quick-add-hero" data-item-id="hunter-wagyu">
+                  + Add
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Signature Combos Section -->
+    <section class="section specials-section" id="specials">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-kicker">Curated Value Deals</span>
+            <h2>Signature Hunt Combos</h2>
+          </div>
+          <p class="section-desc">Pair your favorite burger with crispy truffle fries and a hand-spun shake to save up to 20%.</p>
+        </div>
+
+        <div class="combos-grid" id="combos-grid">
+          <!-- Rendered by app.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Full Interactive Menu & Ordering Section -->
+    <section class="section menu-section" id="menu">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-kicker">Fresh Off the Grill</span>
+            <h2>Build Your Order</h2>
+          </div>
+          <p class="section-desc">Customize patties, spice level, cheese &amp; sauces—or quick-add straight to your bag.</p>
+        </div>
+
+        <!-- Menu Controls -->
+        <div class="menu-controls">
+          <div class="category-tabs" id="category-tabs" role="tablist" aria-label="Menu Categories">
+            <button type="button" class="tab-btn active" data-category="all" role="tab" aria-selected="true">All Menu</button>
+            <button type="button" class="tab-btn" data-category="burgers" role="tab" aria-selected="false">Smash Burgers</button>
+            <button type="button" class="tab-btn" data-category="chicken" role="tab" aria-selected="false">Crispy Chicken</button>
+            <button type="button" class="tab-btn" data-category="sides" role="tab" aria-selected="false">Loaded Sides</button>
+            <button type="button" class="tab-btn" data-category="drinks" role="tab" aria-selected="false">Shakes &amp; Drinks</button>
+          </div>
+
+          <div class="menu-filters-right">
+            <div class="search-box">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+              <input type="search" id="menu-search" placeholder="Search burgers, fries, shakes..." aria-label="Search menu items" />
+            </div>
+
+            <select id="menu-sort" class="sort-select" aria-label="Sort menu items">
+              <option value="featured">Sort: Featured</option>
+              <option value="price-asc">Price: Low to High</option>
+              <option value="price-desc">Price: High to Low</option>
+              <option value="rating">Top Rated</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="tag-filter-row" id="tag-filters">
+          <button type="button" class="tag-pill active" data-tag="all">All</button>
+          <button type="button" class="tag-pill" data-tag="bestseller">🔥 Bestseller</button>
+          <button type="button" class="tag-pill" data-tag="spicy">🌶️ Spicy</button>
+          <button type="button" class="tag-pill" data-tag="double">🥩 Double Patty</button>
+          <button type="button" class="tag-pill" data-tag="veg">🧀 Veg Friendly</button>
+        </div>
+
+        <!-- Menu Grid -->
+        <div class="menu-grid" id="menu-grid">
+          <!-- Rendered dynamically by app.js -->
+        </div>
+
+        <div class="empty-state hidden" id="menu-empty">
+          <p>No menu items matched your search or filter. Try clearing filters!</p>
+          <button type="button" class="btn btn-outline btn-sm" id="reset-filters-btn">Reset Filters</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Table Reservation / Book Now Section -->
+    <section class="section booking-section" id="book-table">
+      <div class="container">
+        <div class="booking-wrapper">
+          <div class="booking-info">
+            <span class="section-kicker">Dine-In Experience</span>
+            <h2>Book Your Table at Burger Hunt</h2>
+            <p class="booking-lead">
+              Skip the weekend wait. Reserve a booth by our open flame kitchen, relax on the rooftop patio, or book our VIP lounge for group feasts.
+            </p>
+
+            <div class="zone-cards">
+              <div class="zone-mini">
+                <strong>🔥 Open Grill Bar</strong>
+                <span>Front-row seats to live cast-iron smashing</span>
+              </div>
+              <div class="zone-mini">
+                <strong>🌿 Rooftop Patio</strong>
+                <span>Evening breeze, fairy lights &amp; acoustic nights</span>
+              </div>
+              <div class="zone-mini">
+                <strong>🛋️ Indoor Lounge</strong>
+                <span>Cozy booths ideal for families &amp; dates</span>
+              </div>
+              <div class="zone-mini">
+                <strong>👑 VIP Hunt Booth</strong>
+                <span>Up to 10 guests with dedicated server</span>
+              </div>
+            </div>
+
+            <!-- Saved Reservations List -->
+            <div class="saved-bookings-panel">
+              <div class="saved-bookings-head">
+                <h3>Your Upcoming Reservations</h3>
+                <span class="booking-count-badge" id="booking-count-badge">0</span>
+              </div>
+              <div id="saved-bookings-list" class="saved-bookings-list">
+                <p class="muted-small">No tables reserved yet. Fill the form to get an instant confirmation pass.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="booking-form-card">
+            <form id="booking-form" novalidate>
+              <div class="form-card-head">
+                <h3>Reserve a Table</h3>
+                <span class="instant-badge">Instant Confirmation</span>
+              </div>
+
+              <div class="form-row-2">
+                <div class="form-group">
+                  <label for="book-name">Full Name *</label>
+                  <input type="text" id="book-name" required placeholder="e.g. Ali Raza" />
+                </div>
+                <div class="form-group">
+                  <label for="book-phone">Phone Number *</label>
+                  <input type="tel" id="book-phone" required placeholder="03XX-XXXXXXX" />
+                </div>
+              </div>
+
+              <div class="form-row-2">
+                <div class="form-group">
+                  <label for="book-date">Date *</label>
+                  <input type="date" id="book-date" required />
+                </div>
+                <div class="form-group">
+                  <label for="book-occasion">Occasion</label>
+                  <select id="book-occasion">
+                    <option value="Casual Dining">Casual Dining</option>
+                    <option value="Date Night">Date Night</option>
+                    <option value="Birthday Celebration">Birthday Celebration</option>
+                    <option value="Friends Hangout">Friends Hangout</option>
+                    <option value="Family Dinner">Family Dinner</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label>Number of Guests *</label>
+                <div class="pill-selector" id="guest-pills">
+                  <button type="button" class="sel-pill" data-guests="2">2 Guests</button>
+                  <button type="button" class="sel-pill active" data-guests="4">4 Guests</button>
+                  <button type="button" class="sel-pill" data-guests="6">6 Guests</button>
+                  <button type="button" class="sel-pill" data-guests="8">8+ Group</button>
+                </div>
+                <input type="hidden" id="book-guests" value="4" />
+              </div>
+
+              <div class="form-group">
+                <label>Select Time Slot *</label>
+                <div class="slot-grid" id="time-slots">
+                  <button type="button" class="slot-btn" data-time="01:30 PM">1:30 PM</button>
+                  <button type="button" class="slot-btn" data-time="03:00 PM">3:00 PM</button>
+                  <button type="button" class="slot-btn" data-time="06:30 PM">6:30 PM</button>
+                  <button type="button" class="slot-btn active" data-time="08:00 PM">8:00 PM</button>
+                  <button type="button" class="slot-btn" data-time="09:30 PM">9:30 PM</button>
+                  <button type="button" class="slot-btn" data-time="11:00 PM">11:00 PM</button>
+                </div>
+                <input type="hidden" id="book-time" value="08:00 PM" />
+              </div>
+
+              <div class="form-group">
+                <label>Preferred Seating Zone *</label>
+                <div class="pill-selector" id="zone-pills">
+                  <button type="button" class="sel-pill active" data-zone="Indoor Lounge">Indoor Lounge</button>
+                  <button type="button" class="sel-pill" data-zone="Open Grill Bar">Open Grill Bar</button>
+                  <button type="button" class="sel-pill" data-zone="Rooftop Patio">Rooftop Patio</button>
+                  <button type="button" class="sel-pill" data-zone="VIP Hunt Booth">VIP Booth</button>
+                </div>
+                <input type="hidden" id="book-zone" value="Indoor Lounge" />
+              </div>
+
+              <div class="form-group">
+                <label for="book-notes">Special Requests (Optional)</label>
+                <textarea id="book-notes" rows="2" placeholder="Window seat, birthday cake setup, high chair..."></textarea>
+              </div>
+
+              <button type="submit" class="btn btn-primary btn-lg btn-block">
+                Confirm Table Reservation
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Live Order Tracker Section -->
+    <section class="section tracker-section" id="track-order">
+      <div class="container">
+        <div class="tracker-card">
+          <div class="tracker-head">
+            <div>
+              <span class="section-kicker">Real-Time Kitchen Status</span>
+              <h2>Live Order Tracker</h2>
+            </div>
+            <div class="tracker-lookup">
+              <input type="text" id="track-input" placeholder="Enter Order ID (e.g. BH-1042)" aria-label="Order ID" />
+              <button type="button" class="btn btn-outline btn-sm" id="track-lookup-btn">Track</button>
+            </div>
+          </div>
+
+          <div id="active-order-view" class="active-order-view">
+            <!-- Rendered by app.js -->
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Craft & Reviews Section -->
+    <section class="section craft-section" id="about">
+      <div class="container">
+        <div class="section-header centered">
+          <span class="section-kicker">Why Burger Hunt</span>
+          <h2>Crafted Without Shortcuts</h2>
+          <p class="section-desc">Every burger is smashed to order with zero frozen patties and house-fermented sauces.</p>
+        </div>
+
+        <div class="craft-grid">
+          <article class="craft-card">
+            <div class="craft-icon">🥩</div>
+            <h3>100% Fresh Prime Chuck &amp; Brisket</h3>
+            <p>Ground fresh every morning at an 80/20 lean-to-fat ratio for lacy, caramelized crust and juicy centers.</p>
+          </article>
+          <article class="craft-card">
+            <div class="craft-icon">🥐</div>
+            <h3>Artisan Potato Brioche Buns</h3>
+            <p>Baked daily and toasted in clarified butter so every bite holds up cleanly from first crunch to last.</p>
+          </article>
+          <article class="craft-card">
+            <div class="craft-icon">🔥</div>
+            <h3>Signature Ember Sauces</h3>
+            <p>From roasted garlic truffle aioli to smoky chipotle glaze, all 7 house sauces are whipped from scratch.</p>
+          </article>
+        </div>
+
+        <div class="reviews-strip">
+          <blockquote class="review-card">
+            <div class="stars">★★★★★</div>
+            <p>"The Double Ember Wagyu crust is unreal. Ordered online and it arrived piping hot in 22 minutes!"</p>
+            <footer>— Hamza Tariq &bull; Verified Order</footer>
+          </blockquote>
+          <blockquote class="review-card">
+            <div class="stars">★★★★★</div>
+            <p>"Booked the Rooftop Patio for our anniversary. Seamless reservation and the Nashville Chicken was 10/10."</p>
+            <footer>— Ayesha Khan &bull; Verified Table Booking</footer>
+          </blockquote>
+          <blockquote class="review-card">
+            <div class="stars">★★★★★</div>
+            <p>"Loaded truffle parmesan fries + salted caramel pretzel shake is my late-night obsession."</p>
+            <footer>— Saad Malik &bull; Verified Order</footer>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer" id="contact">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="#home" class="brand">
+          <span class="brand-text">
+            <strong>BURGER HUNT</strong>
+            <small>SMOKEHOUSE &amp; GRILL</small>
+          </span>
+        </a>
+        <p>Serving flame-seared smash burgers, crispy chicken, and thick shakes daily from 12:00 PM to 2:00 AM.</p>
+        <p class="footer-address">📍 Street 14, Food Arena Boulevard &bull; 📞 +92 300 1234567</p>
+      </div>
+
+      <div class="footer-links">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="#menu">Order Menu</a></li>
+          <li><a href="#specials">Hunt Combos</a></li>
+          <li><a href="#book-table">Book a Table</a></li>
+          <li><a href="#track-order">Track Order</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-newsletter">
+        <h4>Join the Hunt Club</h4>
+        <p>Get secret menu drops &amp; weekend discount codes.</p>
+        <form id="newsletter-form" class="newsletter-form">
+          <input type="email" id="newsletter-email" placeholder="Enter your email" required />
+          <button type="submit" class="btn btn-primary btn-sm">Join</button>
+        </form>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>&copy; <span id="year-span"></span> Burger Hunt Smokehouse. All rights reserved.</p>
+      <p>Promo Codes: <code>HUNT15</code> (15% Off) &bull; <code>FREEDEL</code> (Free Delivery)</p>
+    </div>
+  </footer>
+
+  <!-- Floating Mobile Cart Bar -->
+  <button type="button" class="floating-cart-bar hidden" id="floating-cart-bar">
+    <span id="floating-cart-count">0 items</span>
+    <strong>View Order &bull; <span id="floating-cart-total">Rs. 0</span></strong>
+  </button>
+
+  <!-- Slide-Over Order Cart Drawer -->
+  <div class="drawer-backdrop" id="cart-backdrop" aria-hidden="true"></div>
+  <aside class="cart-drawer" id="cart-drawer" aria-label="Your Order Cart" aria-hidden="true">
+    <div class="drawer-header">
+      <div>
+        <h3>Your Order Bag</h3>
+        <small id="cart-item-summary">0 items added</small>
+      </div>
+      <button type="button" class="icon-close-btn" id="close-cart-btn" aria-label="Close Cart">&times;</button>
+    </div>
+
+    <div class="fulfillment-toggle" role="group" aria-label="Order Type">
+      <button type="button" class="fulfill-btn active" data-type="delivery">🛵 Delivery</button>
+      <button type="button" class="fulfill-btn" data-type="pickup">🏪 Self Pickup</button>
+    </div>
+
+    <div class="drawer-body" id="cart-items-container">
+      <!-- Rendered dynamically by app.js -->
+    </div>
+
+    <div class="drawer-footer" id="cart-footer">
+      <form class="promo-form" id="promo-form">
+        <input type="text" id="promo-input" placeholder="Promo code (try HUNT15)" aria-label="Promo code" />
+        <button type="submit" class="btn btn-outline btn-sm">Apply</button>
+      </form>
+      <div id="promo-feedback" class="promo-feedback"></div>
+
+      <div class="totals-box">
+        <div class="total-row"><span>Subtotal</span><span id="summary-subtotal">Rs. 0</span></div>
+        <div class="total-row discount hidden" id="discount-row"><span>Discount</span><span id="summary-discount">-Rs. 0</span></div>
+        <div class="total-row"><span>Delivery Fee</span><span id="summary-delivery">Rs. 180</span></div>
+        <div class="total-row grand-total"><span>Total Payable</span><span id="summary-total">Rs. 0</span></div>
+      </div>
+
+      <button type="button" class="btn btn-primary btn-lg btn-block" id="proceed-checkout-btn">
+        Proceed to Checkout
+      </button>
+    </div>
+  </aside>
+
+  <!-- Item Customizer Modal -->
+  <div class="modal-backdrop" id="customizer-modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="customizer-title">
+    <div class="modal-card">
+      <button type="button" class="icon-close-btn modal-close" id="close-customizer-btn" aria-label="Close Customizer">&times;</button>
+      <div class="customizer-hero">
+        <img src="images/hero-burger.jpg" alt="" id="cust-img" />
+        <div>
+          <span class="section-kicker" id="cust-cat">Smash Burger</span>
+          <h3 id="cust-title">Item Name</h3>
+          <p id="cust-desc">Item description</p>
+        </div>
+      </div>
+
+      <form id="customizer-form" class="customizer-body">
+        <div class="cust-section" id="cust-size-group">
+          <h4>Patty / Size</h4>
+          <div class="cust-options" id="cust-size-options"></div>
+        </div>
+
+        <div class="cust-section" id="cust-spice-group">
+          <h4>Spice Level</h4>
+          <div class="cust-options" id="cust-spice-options"></div>
+        </div>
+
+        <div class="cust-section" id="cust-addons-group">
+          <h4>Extra Toppings &amp; Upgrades</h4>
+          <div class="cust-addons-grid" id="cust-addons-options"></div>
+        </div>
+
+        <div class="form-group">
+          <label for="cust-notes">Kitchen Instructions</label>
+          <input type="text" id="cust-notes" placeholder="e.g. No pickles, extra sauce on the side" />
+        </div>
+
+        <div class="customizer-footer">
+          <div class="qty-stepper">
+            <button type="button" id="cust-qty-dec" aria-label="Decrease quantity">−</button>
+            <span id="cust-qty-val">1</span>
+            <button type="button" id="cust-qty-inc" aria-label="Increase quantity">+</button>
+          </div>
+          <button type="submit" class="btn btn-primary btn-lg" id="cust-submit-btn">
+            Add to Order &bull; Rs. 0
+          </button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Checkout Modal -->
+  <div class="modal-backdrop" id="checkout-modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="checkout-title">
+    <div class="modal-card modal-md">
+      <button type="button" class="icon-close-btn modal-close" id="close-checkout-btn" aria-label="Close Checkout">&times;</button>
+      <div class="modal-head">
+        <span class="section-kicker">Final Step</span>
+        <h3 id="checkout-title">Complete Your Order</h3>
+      </div>
+
+      <form id="checkout-form" class="checkout-body">
+        <div class="checkout-order-pill" id="checkout-summary-pill"></div>
+
+        <div class="form-row-2">
+          <div class="form-group">
+            <label for="chk-name">Full Name *</label>
+            <input type="text" id="chk-name" required placeholder="Your name" />
+          </div>
+          <div class="form-group">
+            <label for="chk-phone">Mobile Number *</label>
+            <input type="tel" id="chk-phone" required placeholder="03XX-XXXXXXX" />
+          </div>
+        </div>
+
+        <div class="form-group" id="chk-address-group">
+          <label for="chk-address">Delivery Address *</label>
+          <input type="text" id="chk-address" required placeholder="House / Flat #, Street, Sector / Area" />
+        </div>
+
+        <div class="form-group">
+          <label>Payment Method *</label>
+          <div class="pill-selector" id="payment-pills">
+            <button type="button" class="sel-pill active" data-payment="Cash on Delivery">💵 Cash</button>
+            <button type="button" class="sel-pill" data-payment="Card on Delivery">💳 Card</button>
+            <button type="button" class="sel-pill" data-payment="Easypaisa / JazzCash">📱 Mobile Wallet</button>
+          </div>
+          <input type="hidden" id="chk-payment" value="Cash on Delivery" />
+        </div>
+
+        <div class="form-group">
+          <label for="chk-notes">Rider / Pickup Note</label>
+          <input type="text" id="chk-notes" placeholder="Call on arrival, gate code, etc." />
+        </div>
+
+        <button type="submit" class="btn btn-primary btn-lg btn-block" id="place-order-btn">
+          Place Order Now
+        </button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Confirmation Ticket Modal (used for both Orders & Table Bookings) -->
+  <div class="modal-backdrop" id="ticket-modal" aria-hidden="true" role="dialog" aria-modal="true">
+    <div class="modal-card modal-sm ticket-card">
+      <button type="button" class="icon-close-btn modal-close" id="close-ticket-btn" aria-label="Close Confirmation">&times;</button>
+      <div id="ticket-content"></div>
+    </div>
+  </div>
+
+  <!-- Toast Notification Stack -->
+  <div class="toast-container" id="toast-container" aria-live="polite"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
